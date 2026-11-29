@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #241344;
+    background: #ffffff;
+}
+
+/* NAVIGATION */
+
+header {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.brand span {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #241344;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #241344;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #6B4E8C;
+}
+
+.get-started {
+    background: #6B4E8C;
+    color: white !important;
+    padding: 12px 20px;
+    border-radius: 25px;
+}
+
+/* HERO */
+
+.resource-hero {
+    text-align: center;
+    padding: 90px 20px 70px;
+}
+
+.eyebrow {
+    color: #6B4E8C;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.resource-hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.resource-hero h1 span {
+    color: #6B4E8C;
+}
+
+.hero-text {
+    max-width: 650px;
+    margin: auto;
+    color: #666666;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* RESOURCE CATEGORIES */
+
+.resource-categories {
+    padding: 20px 6% 90px;
+}
+
+.resource-categories h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.resource-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.resource-card {
+    padding: 30px;
+    background: #f8f5fb;
+    border: 1px solid #eee7f4;
+    border-radius: 20px;
+}
+
+.resource-icon {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.resource-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.resource-card p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.resource-card a {
+    color: #6B4E8C;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.resource-card a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    nav {
+        display: none;
+    }
+
+    .resource-hero h1 {
+        font-size: 36px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+}

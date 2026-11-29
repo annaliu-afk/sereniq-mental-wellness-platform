@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5fa;
+    color: #241344;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+form {
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(36, 19, 68, 0.10);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+    color: #241344;
+}
+
+input {
+    width: 100%;
+    height: 48px;
+
+    padding: 0 15px;
+
+    border: 1px solid #dcd6e2;
+    border-radius: 8px;
+
+    font-size: 15px;
+    color: #241344;
+
+    outline: none;
+}
+
+input:focus {
+    border-color: #6B4E8C;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+button {
+    width: 100%;
+    height: 50px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: #6B4E8C;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #584075;
+}
